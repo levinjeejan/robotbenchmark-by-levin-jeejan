@@ -1,6 +1,6 @@
 # RobotBenchmark by Levin Jeejan
 
-Experiments and solutions associated with browser-based RobotBenchmark robot-programming challenges.
+RobotBenchmark challenge experiments and solutions, including an obstacle-avoidance exercise.
 
 ## Contents
 
